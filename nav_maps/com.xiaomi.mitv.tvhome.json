@@ -1,0 +1,382 @@
+{
+  "package": "com.xiaomi.mitv.tvhome",
+  "last_updated": "2026-03-19T15:10:14",
+  "device": "Xiaomi MiTV-AZFU0",
+  "device_type": "tv",
+  "screens": {
+    "home_main": {
+      "name": "首页",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "主页，顶部推荐大图，左侧导航栏，焦点默认在内容区",
+      "transitions": {
+        "home_sidebar": {
+          "keys": [
+            "left"
+          ],
+          "verified": "2026-03-18T20:50:00",
+          "notes": "从内容区移到左侧导航栏，焦点落在'首页'tab"
+        }
+      }
+    },
+    "home_sidebar": {
+      "name": "侧边栏-首页",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "左侧导航栏展开，焦点在'首页'位置。顺序：我的/应用/搜索/历史/首页/儿童/电视剧/电影/综艺/VIP/看电视/免费/新闻/短视频/体育/美网/音乐/K歌/动漫/教育/单片付费/纪录片/文旅/商城",
+      "transitions": {
+        "home_main": {
+          "keys": [
+            "right"
+          ],
+          "verified": "2026-03-18T20:50:00",
+          "notes": "回到首页内容区"
+        },
+        "home_my": {
+          "keys": [
+            "up*4"
+          ],
+          "verified": null,
+          "notes": "向上移动到'我的'"
+        },
+        "home_apps": {
+          "keys": [
+            "up*3"
+          ],
+          "verified": null,
+          "notes": "向上移动到'应用'"
+        },
+        "home_search": {
+          "keys": [
+            "up*2"
+          ],
+          "verified": null,
+          "notes": "向上移动到'搜索'"
+        },
+        "home_history": {
+          "keys": [
+            "up"
+          ],
+          "verified": null,
+          "notes": "向上移动到'历史'"
+        },
+        "sidebar_kids": {
+          "keys": [
+            "down"
+          ],
+          "verified": null,
+          "notes": "儿童"
+        },
+        "sidebar_tvdrama": {
+          "keys": [
+            "down*2"
+          ],
+          "verified": null,
+          "notes": "电视剧"
+        },
+        "sidebar_movie": {
+          "keys": [
+            "down*3"
+          ],
+          "verified": null,
+          "notes": "电影"
+        },
+        "sidebar_variety": {
+          "keys": [
+            "down*4"
+          ],
+          "verified": null,
+          "notes": "综艺"
+        },
+        "sidebar_vip": {
+          "keys": [
+            "down*5"
+          ],
+          "verified": null,
+          "notes": "VIP"
+        },
+        "sidebar_livetv": {
+          "keys": [
+            "down*6"
+          ],
+          "verified": null,
+          "notes": "看电视"
+        },
+        "sidebar_free": {
+          "keys": [
+            "down*7"
+          ],
+          "verified": null,
+          "notes": "免费"
+        },
+        "sidebar_news": {
+          "keys": [
+            "down*8"
+          ],
+          "verified": "2026-03-18T20:50:00",
+          "notes": "新闻"
+        },
+        "sidebar_shortvideo": {
+          "keys": [
+            "down*9"
+          ],
+          "verified": "2026-03-18T20:50:00",
+          "notes": "短视频"
+        },
+        "sidebar_sports": {
+          "keys": [
+            "down*10"
+          ],
+          "verified": "2026-03-18T20:50:00",
+          "notes": "体育"
+        },
+        "sidebar_usopen": {
+          "keys": [
+            "down*11"
+          ],
+          "verified": "2026-03-18T20:50:00",
+          "notes": "美网"
+        },
+        "home_music": {
+          "keys": [
+            "down*12",
+            "center"
+          ],
+          "verified": "2026-03-18T20:51:00",
+          "notes": "音乐tab，按center进入音乐页面"
+        }
+      }
+    },
+    "home_music": {
+      "name": "音乐",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "音乐页面，顶部MV/音乐/我的标签，下方有音乐VIP/精选热歌/新歌速递，功能入口：搜索/歌单/歌手/榜单",
+      "transitions": {
+        "home_sidebar": {
+          "keys": [
+            "left"
+          ],
+          "verified": "2026-03-18T20:51:00",
+          "notes": "回到侧边栏，焦点在音乐位置"
+        },
+        "home_main": {
+          "keys": [
+            "left",
+            "up*12",
+            "center"
+          ],
+          "verified": null,
+          "notes": "回到首页：先到侧边栏，上移到首页，按center"
+        }
+      }
+    },
+    "sidebar_kids": {
+      "name": "儿童",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "儿童页面，从侧边栏进入",
+      "transitions": {
+        "home_sidebar": {
+          "keys": [
+            "left"
+          ],
+          "verified": null,
+          "notes": "返回侧边栏"
+        }
+      }
+    },
+    "sidebar_tvdrama": {
+      "name": "电视剧",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "电视剧页面，从侧边栏进入",
+      "transitions": {
+        "home_sidebar": {
+          "keys": [
+            "left"
+          ],
+          "verified": null,
+          "notes": "返回侧边栏"
+        }
+      }
+    },
+    "sidebar_movie": {
+      "name": "电影",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "电影页面，从侧边栏进入",
+      "transitions": {
+        "home_sidebar": {
+          "keys": [
+            "left"
+          ],
+          "verified": null,
+          "notes": "返回侧边栏"
+        }
+      }
+    },
+    "sidebar_variety": {
+      "name": "综艺",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "综艺页面，从侧边栏进入",
+      "transitions": {
+        "home_sidebar": {
+          "keys": [
+            "left"
+          ],
+          "verified": null,
+          "notes": "返回侧边栏"
+        }
+      }
+    },
+    "sidebar_vip": {
+      "name": "VIP",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "VIP页面，从侧边栏进入",
+      "transitions": {
+        "home_sidebar": {
+          "keys": [
+            "left"
+          ],
+          "verified": null,
+          "notes": "返回侧边栏"
+        }
+      }
+    },
+    "sidebar_livetv": {
+      "name": "看电视",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "看电视页面，从侧边栏进入",
+      "transitions": {
+        "home_sidebar": {
+          "keys": [
+            "left"
+          ],
+          "verified": null,
+          "notes": "返回侧边栏"
+        }
+      }
+    },
+    "sidebar_free": {
+      "name": "免费",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "免费页面，从侧边栏进入",
+      "transitions": {
+        "home_sidebar": {
+          "keys": [
+            "left"
+          ],
+          "verified": null,
+          "notes": "返回侧边栏"
+        }
+      }
+    },
+    "sidebar_news": {
+      "name": "新闻",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "新闻页面，从侧边栏进入",
+      "transitions": {
+        "home_sidebar": {
+          "keys": [
+            "left"
+          ],
+          "verified": null,
+          "notes": "返回侧边栏"
+        }
+      }
+    },
+    "sidebar_shortvideo": {
+      "name": "短视频",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "短视频页面，从侧边栏进入",
+      "transitions": {
+        "home_sidebar": {
+          "keys": [
+            "left"
+          ],
+          "verified": null,
+          "notes": "返回侧边栏"
+        }
+      }
+    },
+    "sidebar_sports": {
+      "name": "体育",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "体育页面，从侧边栏进入",
+      "transitions": {
+        "home_sidebar": {
+          "keys": [
+            "left"
+          ],
+          "verified": null,
+          "notes": "返回侧边栏"
+        }
+      }
+    },
+    "sidebar_usopen": {
+      "name": "美网",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "美网页面，从侧边栏进入",
+      "transitions": {
+        "home_sidebar": {
+          "keys": [
+            "left"
+          ],
+          "verified": null,
+          "notes": "返回侧边栏"
+        }
+      }
+    },
+    "home_my": {
+      "name": "我的",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "我的页面，从侧边栏进入",
+      "transitions": {
+        "home_sidebar": {
+          "keys": [
+            "left"
+          ],
+          "verified": null,
+          "notes": "返回侧边栏"
+        }
+      }
+    },
+    "home_apps": {
+      "name": "应用",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "应用页面，从侧边栏进入",
+      "transitions": {
+        "home_sidebar": {
+          "keys": [
+            "left"
+          ],
+          "verified": null,
+          "notes": "返回侧边栏"
+        }
+      }
+    },
+    "home_search": {
+      "name": "搜索",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "搜索页面，从侧边栏进入",
+      "transitions": {
+        "home_sidebar": {
+          "keys": [
+            "left"
+          ],
+          "verified": null,
+          "notes": "返回侧边栏"
+        }
+      }
+    },
+    "home_history": {
+      "name": "历史",
+      "activity": "com.xiaomi.mitv.tvhome",
+      "visual_hint": "历史页面，从侧边栏进入",
+      "transitions": {
+        "home_sidebar": {
+          "keys": [
+            "left"
+          ],
+          "verified": null,
+          "notes": "返回侧边栏"
+        }
+      }
+    }
+  }
+}
