@@ -136,7 +136,31 @@ args = ["/absolute/path/to/android_debug-mcp-server/server.py"]
 
 ## HDMI 视频观察
 
-如果你要让 Agent 优先用视频而不是截图，需要在**有 Camera 权限的终端**里单独启动视频代理：
+如果你要让 Agent 优先用视频而不是截图，需要在**有 Camera 权限的终端**里单独启动视频代理。
+
+### 推荐：用启动脚本（自动选端口、不误杀其它服务）
+
+```bash
+scripts/start_video_agent.sh --device-name "USB Video"
+```
+
+脚本行为：
+
+- 默认用 8765；被其它进程占用时自动改用 8775-8799 中的空闲端口
+- **只结束命令行含 `video_capture_agent.py` 的进程**，端口上的其它服务一律不碰（显式 `--port` 指向被占端口时退出码 3 并列出占用者）
+- `--check` 只打印端口决策，不启动也不终止任何进程
+- 就绪判定是 `/health` 返回 `opened=true` 且 `has_frame=true`
+
+端口不是 8765 时，需要通过环境变量把 MCP 指向实际端口：
+
+```bash
+export ANDROID_VIDEO_AGENT_URL=http://127.0.0.1:8775
+```
+
+或在 MCP 配置里为该服务设置同名环境变量（Claude：`mcpServers.android-debug.env`；Codex：`[mcp_servers.android-debug.env]`）。
+改完需要重启 / 重连 MCP 才生效。
+
+### 前台运行（调试用）
 
 ```bash
 .venv/bin/python scripts/video_capture_agent.py --device-name "USB Video" --force-open
